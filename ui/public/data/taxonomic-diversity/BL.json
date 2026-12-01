@@ -1,79 +1,85 @@
 {
   "countryCode": "BL",
   "countryName": "Saint Barthélemy",
-  "totalSpecies": 2876,
+  "totalSpecies": 3203,
   "groups": [
     {
       "name": "Other",
-      "species": 893,
-      "percentage": 31.1,
+      "species": 984,
+      "percentage": 30.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 731,
-      "percentage": 25.4,
+      "species": 837,
+      "percentage": 26.1,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
-      "species": 473,
-      "percentage": 16.4,
+      "species": 534,
+      "percentage": 16.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 386,
-      "percentage": 13.4,
+      "species": 411,
+      "percentage": 12.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 164,
-      "percentage": 5.7,
+      "species": 173,
+      "percentage": 5.4,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 69,
+      "species": 76,
       "percentage": 2.4,
       "kingdom": "Plantae"
     },
     {
       "name": "Arachnids",
-      "species": 51,
-      "percentage": 1.8,
+      "species": 64,
+      "percentage": 2,
       "kingdom": "Animalia"
     },
     {
       "name": "Reptiles",
-      "species": 31,
+      "species": 35,
       "percentage": 1.1,
       "kingdom": "Animalia"
     },
     {
       "name": "Mammals",
-      "species": 27,
+      "species": 29,
       "percentage": 0.9,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 17,
+      "species": 19,
       "percentage": 0.6,
       "kingdom": "Chromista"
     },
     {
       "name": "Basidiomycota",
-      "species": 11,
+      "species": 13,
       "percentage": 0.4,
       "kingdom": "Fungi"
     },
     {
       "name": "Amphibians",
-      "species": 6,
+      "species": 8,
       "percentage": 0.2,
       "kingdom": "Animalia"
+    },
+    {
+      "name": "Ferns",
+      "species": 6,
+      "percentage": 0.2,
+      "kingdom": "Plantae"
     },
     {
       "name": "Sac Fungi",
@@ -84,12 +90,6 @@
     {
       "name": "Mosses",
       "species": 4,
-      "percentage": 0.1,
-      "kingdom": "Plantae"
-    },
-    {
-      "name": "Ferns",
-      "species": 3,
       "percentage": 0.1,
       "kingdom": "Plantae"
     },
@@ -109,22 +109,22 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 2031,
-      "percentage": 70.6
+      "species": 2238,
+      "percentage": 69.9
     },
     {
       "kingdom": "Plantae",
-      "species": 808,
-      "percentage": 28.1
+      "species": 924,
+      "percentage": 28.8
     },
     {
       "kingdom": "Chromista",
-      "species": 17,
+      "species": 19,
       "percentage": 0.6
     },
     {
       "kingdom": "Fungi",
-      "species": 17,
+      "species": 19,
       "percentage": 0.6
     },
     {
@@ -134,11 +134,11 @@
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 1408,
-    "uniqueFamilies": 665,
-    "uniqueOrders": 185,
+    "uniqueGenera": 1535,
+    "uniqueFamilies": 715,
+    "uniqueOrders": 193,
     "uniqueClasses": 41,
-    "uniquePhyla": 12,
+    "uniquePhyla": 11,
     "uniqueKingdoms": 5
   }
 }

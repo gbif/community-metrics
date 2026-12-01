@@ -1,55 +1,55 @@
 {
   "countryCode": "SM",
   "countryName": "San Marino",
-  "totalSpecies": 796,
+  "totalSpecies": 856,
   "groups": [
     {
       "name": "Insects",
-      "species": 356,
-      "percentage": 44.7,
+      "species": 358,
+      "percentage": 41.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
       "species": 267,
-      "percentage": 33.5,
+      "percentage": 31.2,
       "kingdom": "Plantae"
     },
     {
       "name": "Birds",
-      "species": 94,
-      "percentage": 11.8,
+      "species": 133,
+      "percentage": 15.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Arachnids",
       "species": 30,
-      "percentage": 3.8,
+      "percentage": 3.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Sac Fungi",
-      "species": 17,
-      "percentage": 2.1,
+      "species": 28,
+      "percentage": 3.3,
       "kingdom": "Fungi"
     },
     {
       "name": "Molluscs",
-      "species": 7,
+      "species": 8,
+      "percentage": 0.9,
+      "kingdom": "Animalia"
+    },
+    {
+      "name": "Other",
+      "species": 8,
       "percentage": 0.9,
       "kingdom": "Animalia"
     },
     {
       "name": "Gymnosperms",
       "species": 6,
-      "percentage": 0.8,
+      "percentage": 0.7,
       "kingdom": "Plantae"
-    },
-    {
-      "name": "Other",
-      "species": 6,
-      "percentage": 0.8,
-      "kingdom": "Animalia"
     },
     {
       "name": "Basidiomycota",
@@ -70,10 +70,22 @@
       "kingdom": "Animalia"
     },
     {
+      "name": "Other",
+      "species": 3,
+      "percentage": 0.4,
+      "kingdom": "Plantae"
+    },
+    {
       "name": "Mosses",
+      "species": 2,
+      "percentage": 0.2,
+      "kingdom": "Plantae"
+    },
+    {
+      "name": "Other",
       "species": 1,
       "percentage": 0.1,
-      "kingdom": "Plantae"
+      "kingdom": "Chromista"
     },
     {
       "name": "Reptiles",
@@ -85,26 +97,31 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 497,
-      "percentage": 62.4
+      "species": 541,
+      "percentage": 63.2
     },
     {
       "kingdom": "Plantae",
-      "species": 277,
-      "percentage": 34.8
+      "species": 281,
+      "percentage": 32.8
     },
     {
       "kingdom": "Fungi",
-      "species": 22,
-      "percentage": 2.8
+      "species": 33,
+      "percentage": 3.9
+    },
+    {
+      "kingdom": "Chromista",
+      "species": 1,
+      "percentage": 0.1
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 223,
-    "uniqueFamilies": 102,
-    "uniqueOrders": 41,
+    "uniqueGenera": 236,
+    "uniqueFamilies": 114,
+    "uniqueOrders": 43,
     "uniqueClasses": 9,
-    "uniquePhyla": 3,
-    "uniqueKingdoms": 3
+    "uniquePhyla": 4,
+    "uniqueKingdoms": 4
   }
 }

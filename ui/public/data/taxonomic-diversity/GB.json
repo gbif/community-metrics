@@ -1,83 +1,83 @@
 {
   "countryCode": "GB",
   "countryName": "United Kingdom of Great Britain and Northern Ireland",
-  "totalSpecies": 69657,
+  "totalSpecies": 70200,
   "groups": [
     {
       "name": "Insects",
-      "species": 21450,
-      "percentage": 30.8,
+      "species": 21498,
+      "percentage": 30.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Sac Fungi",
-      "species": 10152,
-      "percentage": 14.6,
+      "species": 10310,
+      "percentage": 14.7,
       "kingdom": "Fungi"
     },
     {
       "name": "Other",
-      "species": 9331,
-      "percentage": 13.4,
+      "species": 9295,
+      "percentage": 13.2,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 8340,
-      "percentage": 12,
+      "species": 8589,
+      "percentage": 12.2,
       "kingdom": "Plantae"
     },
     {
       "name": "Basidiomycota",
-      "species": 5858,
+      "species": 5880,
       "percentage": 8.4,
       "kingdom": "Fungi"
     },
     {
       "name": "Other",
-      "species": 3290,
-      "percentage": 4.7,
+      "species": 3261,
+      "percentage": 4.6,
       "kingdom": "Chromista"
     },
     {
       "name": "Molluscs",
-      "species": 2619,
+      "species": 2647,
       "percentage": 3.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 1889,
+      "species": 1899,
       "percentage": 2.7,
       "kingdom": "Plantae"
     },
     {
       "name": "Arachnids",
-      "species": 1544,
+      "species": 1566,
       "percentage": 2.2,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 1443,
+      "species": 1458,
       "percentage": 2.1,
       "kingdom": "Bacteria"
     },
     {
       "name": "Birds",
-      "species": 1059,
+      "species": 1074,
       "percentage": 1.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Mosses",
-      "species": 941,
+      "species": 965,
       "percentage": 1.4,
       "kingdom": "Plantae"
     },
     {
       "name": "Other",
-      "species": 644,
+      "species": 627,
       "percentage": 0.9,
       "kingdom": "Protozoa"
     },
@@ -89,7 +89,13 @@
     },
     {
       "name": "Ferns",
-      "species": 199,
+      "species": 193,
+      "percentage": 0.3,
+      "kingdom": "Plantae"
+    },
+    {
+      "name": "Gymnosperms",
+      "species": 191,
       "percentage": 0.3,
       "kingdom": "Plantae"
     },
@@ -100,12 +106,6 @@
       "kingdom": "Animalia"
     },
     {
-      "name": "Gymnosperms",
-      "species": 160,
-      "percentage": 0.2,
-      "kingdom": "Plantae"
-    },
-    {
       "name": "Reptiles",
       "species": 51,
       "percentage": 0.1,
@@ -113,9 +113,15 @@
     },
     {
       "name": "Amphibians",
-      "species": 28,
+      "species": 27,
       "percentage": 0,
       "kingdom": "Animalia"
+    },
+    {
+      "name": "Other",
+      "species": 18,
+      "percentage": 0,
+      "kingdom": "Viruses"
     },
     {
       "name": "Other",
@@ -125,13 +131,7 @@
     },
     {
       "name": "Other",
-      "species": 9,
-      "percentage": 0,
-      "kingdom": "Viruses"
-    },
-    {
-      "name": "Other",
-      "species": 2,
+      "species": 3,
       "percentage": 0,
       "kingdom": "incertae sedis"
     }
@@ -139,33 +139,38 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 36273,
-      "percentage": 52.1
+      "species": 36349,
+      "percentage": 51.8
     },
     {
       "kingdom": "Fungi",
-      "species": 16454,
-      "percentage": 23.6
+      "species": 16634,
+      "percentage": 23.7
     },
     {
       "kingdom": "Plantae",
-      "species": 11529,
-      "percentage": 16.6
+      "species": 11837,
+      "percentage": 16.9
     },
     {
       "kingdom": "Chromista",
-      "species": 3290,
-      "percentage": 4.7
+      "species": 3261,
+      "percentage": 4.6
     },
     {
       "kingdom": "Bacteria",
-      "species": 1443,
+      "species": 1458,
       "percentage": 2.1
     },
     {
       "kingdom": "Protozoa",
-      "species": 644,
+      "species": 627,
       "percentage": 0.9
+    },
+    {
+      "kingdom": "Viruses",
+      "species": 18,
+      "percentage": 0
     },
     {
       "kingdom": "Archaea",
@@ -173,22 +178,17 @@
       "percentage": 0
     },
     {
-      "kingdom": "Viruses",
-      "species": 9,
-      "percentage": 0
-    },
-    {
       "kingdom": "incertae sedis",
-      "species": 2,
+      "species": 3,
       "percentage": 0
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 13656,
-    "uniqueFamilies": 3397,
-    "uniqueOrders": 453,
+    "uniqueGenera": 13711,
+    "uniqueFamilies": 3419,
+    "uniqueOrders": 454,
     "uniqueClasses": 86,
-    "uniquePhyla": 35,
+    "uniquePhyla": 34,
     "uniqueKingdoms": 9
   }
 }

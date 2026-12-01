@@ -1,42 +1,42 @@
 {
   "countryCode": "AL",
   "countryName": "Albania",
-  "totalSpecies": 8117,
+  "totalSpecies": 8281,
   "groups": [
     {
       "name": "Insects",
-      "species": 2954,
-      "percentage": 36.4,
+      "species": 2973,
+      "percentage": 35.9,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 2669,
-      "percentage": 32.9,
+      "species": 2802,
+      "percentage": 33.8,
       "kingdom": "Plantae"
     },
     {
-      "name": "Birds",
-      "species": 519,
-      "percentage": 6.4,
+      "name": "Other",
+      "species": 520,
+      "percentage": 6.3,
       "kingdom": "Animalia"
     },
     {
-      "name": "Other",
-      "species": 519,
-      "percentage": 6.4,
+      "name": "Birds",
+      "species": 515,
+      "percentage": 6.2,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 467,
-      "percentage": 5.8,
+      "species": 475,
+      "percentage": 5.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Arachnids",
       "species": 218,
-      "percentage": 2.7,
+      "percentage": 2.6,
       "kingdom": "Animalia"
     },
     {
@@ -47,19 +47,19 @@
     },
     {
       "name": "Mosses",
-      "species": 138,
+      "species": 139,
       "percentage": 1.7,
       "kingdom": "Plantae"
     },
     {
       "name": "Other",
-      "species": 96,
-      "percentage": 1.2,
+      "species": 95,
+      "percentage": 1.1,
       "kingdom": "Plantae"
     },
     {
       "name": "Basidiomycota",
-      "species": 80,
+      "species": 83,
       "percentage": 1,
       "kingdom": "Fungi"
     },
@@ -83,13 +83,13 @@
     },
     {
       "name": "Ferns",
-      "species": 34,
+      "species": 36,
       "percentage": 0.4,
       "kingdom": "Plantae"
     },
     {
       "name": "Gymnosperms",
-      "species": 27,
+      "species": 28,
       "percentage": 0.3,
       "kingdom": "Plantae"
     },
@@ -116,22 +116,28 @@
       "species": 2,
       "percentage": 0,
       "kingdom": "Fungi"
+    },
+    {
+      "name": "Other",
+      "species": 1,
+      "percentage": 0,
+      "kingdom": "Viruses"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 4814,
-      "percentage": 59.3
+      "species": 4838,
+      "percentage": 58.4
     },
     {
       "kingdom": "Plantae",
-      "species": 2964,
-      "percentage": 36.5
+      "species": 3100,
+      "percentage": 37.4
     },
     {
       "kingdom": "Fungi",
-      "species": 261,
+      "species": 264,
       "percentage": 3.2
     },
     {
@@ -148,14 +154,19 @@
       "kingdom": "Protozoa",
       "species": 3,
       "percentage": 0
+    },
+    {
+      "kingdom": "Viruses",
+      "species": 1,
+      "percentage": 0
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 2768,
-    "uniqueFamilies": 818,
-    "uniqueOrders": 192,
+    "uniqueGenera": 2777,
+    "uniqueFamilies": 822,
+    "uniqueOrders": 193,
     "uniqueClasses": 43,
     "uniquePhyla": 12,
-    "uniqueKingdoms": 6
+    "uniqueKingdoms": 7
   }
 }

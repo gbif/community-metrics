@@ -1,49 +1,55 @@
 {
   "countryCode": "NC",
   "countryName": "New Caledonia",
-  "totalSpecies": 25267,
+  "totalSpecies": 26934,
   "groups": [
     {
       "name": "Other",
-      "species": 10302,
-      "percentage": 40.8,
+      "species": 10320,
+      "percentage": 38.3,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 5546,
-      "percentage": 21.9,
+      "species": 5540,
+      "percentage": 20.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 4213,
-      "percentage": 16.7,
+      "species": 4216,
+      "percentage": 15.7,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
-      "species": 1975,
-      "percentage": 7.8,
+      "species": 1985,
+      "percentage": 7.4,
       "kingdom": "Animalia"
     },
     {
-      "name": "Other",
-      "species": 619,
-      "percentage": 2.4,
-      "kingdom": "Plantae"
-    },
-    {
-      "name": "Other",
-      "species": 581,
-      "percentage": 2.3,
-      "kingdom": "Chromista"
+      "name": "Basidiomycota",
+      "species": 1587,
+      "percentage": 5.9,
+      "kingdom": "Fungi"
     },
     {
       "name": "Sac Fungi",
-      "species": 556,
-      "percentage": 2.2,
+      "species": 713,
+      "percentage": 2.6,
       "kingdom": "Fungi"
+    },
+    {
+      "name": "Other",
+      "species": 652,
+      "percentage": 2.4,
+      "kingdom": "Chromista"
+    },
+    {
+      "name": "Other",
+      "species": 624,
+      "percentage": 2.3,
+      "kingdom": "Plantae"
     },
     {
       "name": "Ferns",
@@ -53,20 +59,14 @@
     },
     {
       "name": "Mosses",
-      "species": 268,
-      "percentage": 1.1,
+      "species": 278,
+      "percentage": 1,
       "kingdom": "Plantae"
     },
     {
-      "name": "Basidiomycota",
-      "species": 201,
-      "percentage": 0.8,
-      "kingdom": "Fungi"
-    },
-    {
       "name": "Arachnids",
-      "species": 198,
-      "percentage": 0.8,
+      "species": 200,
+      "percentage": 0.7,
       "kingdom": "Animalia"
     },
     {
@@ -78,7 +78,7 @@
     {
       "name": "Reptiles",
       "species": 119,
-      "percentage": 0.5,
+      "percentage": 0.4,
       "kingdom": "Animalia"
     },
     {
@@ -89,7 +89,7 @@
     },
     {
       "name": "Other",
-      "species": 59,
+      "species": 57,
       "percentage": 0.2,
       "kingdom": "Bacteria"
     },
@@ -101,15 +101,15 @@
     },
     {
       "name": "Other",
-      "species": 14,
+      "species": 24,
       "percentage": 0.1,
-      "kingdom": "Fungi"
+      "kingdom": "Protozoa"
     },
     {
       "name": "Other",
-      "species": 13,
+      "species": 16,
       "percentage": 0.1,
-      "kingdom": "Protozoa"
+      "kingdom": "Fungi"
     },
     {
       "name": "Amphibians",
@@ -127,32 +127,32 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 18386,
-      "percentage": 72.8
+      "species": 18410,
+      "percentage": 68.4
     },
     {
       "kingdom": "Plantae",
-      "species": 5456,
-      "percentage": 21.6
+      "species": 5474,
+      "percentage": 20.3
     },
     {
       "kingdom": "Fungi",
-      "species": 771,
-      "percentage": 3.1
+      "species": 2316,
+      "percentage": 8.6
     },
     {
       "kingdom": "Chromista",
-      "species": 581,
-      "percentage": 2.3
+      "species": 652,
+      "percentage": 2.4
     },
     {
       "kingdom": "Bacteria",
-      "species": 59,
+      "species": 57,
       "percentage": 0.2
     },
     {
       "kingdom": "Protozoa",
-      "species": 13,
+      "species": 24,
       "percentage": 0.1
     },
     {
@@ -163,8 +163,8 @@
   ],
   "taxonomicRanks": {
     "uniqueGenera": 6915,
-    "uniqueFamilies": 2007,
-    "uniqueOrders": 318,
+    "uniqueFamilies": 2010,
+    "uniqueOrders": 319,
     "uniqueClasses": 62,
     "uniquePhyla": 21,
     "uniqueKingdoms": 7

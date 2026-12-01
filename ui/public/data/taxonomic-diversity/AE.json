@@ -1,41 +1,41 @@
 {
   "countryCode": "AE",
   "countryName": "United Arab Emirates",
-  "totalSpecies": 3928,
+  "totalSpecies": 3992,
   "groups": [
     {
       "name": "Insects",
-      "species": 985,
-      "percentage": 25.1,
+      "species": 999,
+      "percentage": 25,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 816,
-      "percentage": 20.8,
+      "species": 820,
+      "percentage": 20.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 672,
+      "species": 683,
       "percentage": 17.1,
       "kingdom": "Plantae"
     },
     {
       "name": "Birds",
-      "species": 658,
-      "percentage": 16.8,
+      "species": 665,
+      "percentage": 16.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 435,
-      "percentage": 11.1,
+      "species": 459,
+      "percentage": 11.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Arachnids",
-      "species": 102,
+      "species": 103,
       "percentage": 2.6,
       "kingdom": "Animalia"
     },
@@ -48,12 +48,12 @@
     {
       "name": "Mammals",
       "species": 57,
-      "percentage": 1.5,
+      "percentage": 1.4,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 45,
+      "species": 44,
       "percentage": 1.1,
       "kingdom": "Bacteria"
     },
@@ -65,19 +65,19 @@
     },
     {
       "name": "Basidiomycota",
-      "species": 11,
+      "species": 12,
       "percentage": 0.3,
       "kingdom": "Fungi"
     },
     {
       "name": "Sac Fungi",
-      "species": 8,
+      "species": 9,
       "percentage": 0.2,
       "kingdom": "Fungi"
     },
     {
       "name": "Other",
-      "species": 7,
+      "species": 8,
       "percentage": 0.2,
       "kingdom": "Plantae"
     },
@@ -115,23 +115,29 @@
       "name": "Other",
       "species": 1,
       "percentage": 0,
+      "kingdom": "Viruses"
+    },
+    {
+      "name": "Other",
+      "species": 1,
+      "percentage": 0,
       "kingdom": "incertae sedis"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 3135,
+      "species": 3185,
       "percentage": 79.8
     },
     {
       "kingdom": "Plantae",
-      "species": 684,
+      "species": 696,
       "percentage": 17.4
     },
     {
       "kingdom": "Bacteria",
-      "species": 45,
+      "species": 44,
       "percentage": 1.1
     },
     {
@@ -141,7 +147,7 @@
     },
     {
       "kingdom": "Fungi",
-      "species": 19,
+      "species": 21,
       "percentage": 0.5
     },
     {
@@ -150,17 +156,22 @@
       "percentage": 0.1
     },
     {
+      "kingdom": "Viruses",
+      "species": 1,
+      "percentage": 0
+    },
+    {
       "kingdom": "incertae sedis",
       "species": 1,
       "percentage": 0
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 1886,
-    "uniqueFamilies": 758,
-    "uniqueOrders": 185,
+    "uniqueGenera": 1913,
+    "uniqueFamilies": 761,
+    "uniqueOrders": 184,
     "uniqueClasses": 37,
     "uniquePhyla": 10,
-    "uniqueKingdoms": 7
+    "uniqueKingdoms": 8
   }
 }

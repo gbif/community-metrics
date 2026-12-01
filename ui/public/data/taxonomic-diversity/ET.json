@@ -1,41 +1,41 @@
 {
   "countryCode": "ET",
   "countryName": "Ethiopia",
-  "totalSpecies": 11269,
+  "totalSpecies": 11443,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 5591,
-      "percentage": 49.6,
+      "species": 5696,
+      "percentage": 49.8,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
-      "species": 2129,
-      "percentage": 18.9,
+      "species": 2121,
+      "percentage": 18.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 922,
-      "percentage": 8.2,
+      "species": 925,
+      "percentage": 8.1,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 426,
-      "percentage": 3.8,
+      "species": 427,
+      "percentage": 3.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Basidiomycota",
-      "species": 392,
-      "percentage": 3.5,
+      "species": 394,
+      "percentage": 3.4,
       "kingdom": "Fungi"
     },
     {
       "name": "Mammals",
-      "species": 284,
+      "species": 291,
       "percentage": 2.5,
       "kingdom": "Animalia"
     },
@@ -47,37 +47,37 @@
     },
     {
       "name": "Mosses",
-      "species": 249,
-      "percentage": 2.2,
+      "species": 260,
+      "percentage": 2.3,
       "kingdom": "Plantae"
     },
     {
       "name": "Sac Fungi",
-      "species": 218,
-      "percentage": 1.9,
+      "species": 252,
+      "percentage": 2.2,
       "kingdom": "Fungi"
     },
     {
       "name": "Reptiles",
-      "species": 190,
+      "species": 197,
       "percentage": 1.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Ferns",
-      "species": 183,
+      "species": 181,
       "percentage": 1.6,
       "kingdom": "Plantae"
     },
     {
       "name": "Other",
-      "species": 164,
+      "species": 166,
       "percentage": 1.5,
       "kingdom": "Plantae"
     },
     {
       "name": "Molluscs",
-      "species": 110,
+      "species": 114,
       "percentage": 1,
       "kingdom": "Animalia"
     },
@@ -89,13 +89,13 @@
     },
     {
       "name": "Other",
-      "species": 23,
+      "species": 26,
       "percentage": 0.2,
       "kingdom": "Bacteria"
     },
     {
       "name": "Gymnosperms",
-      "species": 14,
+      "species": 15,
       "percentage": 0.1,
       "kingdom": "Plantae"
     },
@@ -113,8 +113,8 @@
     },
     {
       "name": "Other",
-      "species": 4,
-      "percentage": 0,
+      "species": 7,
+      "percentage": 0.1,
       "kingdom": "Viruses"
     },
     {
@@ -122,27 +122,33 @@
       "species": 2,
       "percentage": 0,
       "kingdom": "Protozoa"
+    },
+    {
+      "name": "Other",
+      "species": 1,
+      "percentage": 0,
+      "kingdom": "Archaea"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Plantae",
-      "species": 6201,
-      "percentage": 55
+      "species": 6318,
+      "percentage": 55.2
     },
     {
       "kingdom": "Animalia",
-      "species": 4410,
-      "percentage": 39.1
+      "species": 4424,
+      "percentage": 38.7
     },
     {
       "kingdom": "Fungi",
-      "species": 621,
-      "percentage": 5.5
+      "species": 657,
+      "percentage": 5.7
     },
     {
       "kingdom": "Bacteria",
-      "species": 23,
+      "species": 26,
       "percentage": 0.2
     },
     {
@@ -152,21 +158,26 @@
     },
     {
       "kingdom": "Viruses",
-      "species": 4,
-      "percentage": 0
+      "species": 7,
+      "percentage": 0.1
     },
     {
       "kingdom": "Protozoa",
       "species": 2,
       "percentage": 0
+    },
+    {
+      "kingdom": "Archaea",
+      "species": 1,
+      "percentage": 0
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 2093,
-    "uniqueFamilies": 583,
-    "uniqueOrders": 148,
+    "uniqueGenera": 2090,
+    "uniqueFamilies": 584,
+    "uniqueOrders": 146,
     "uniqueClasses": 34,
     "uniquePhyla": 14,
-    "uniqueKingdoms": 7
+    "uniqueKingdoms": 8
   }
 }

@@ -1,67 +1,67 @@
 {
   "countryCode": "GA",
   "countryName": "Gabon",
-  "totalSpecies": 12653,
+  "totalSpecies": 12713,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 5941,
-      "percentage": 47,
+      "species": 5962,
+      "percentage": 46.9,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
-      "species": 2392,
+      "species": 2401,
       "percentage": 18.9,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 1393,
+      "species": 1402,
       "percentage": 11,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 670,
-      "percentage": 5.3,
+      "species": 665,
+      "percentage": 5.2,
       "kingdom": "Animalia"
     },
     {
       "name": "Sac Fungi",
-      "species": 379,
+      "species": 387,
       "percentage": 3,
       "kingdom": "Fungi"
     },
     {
       "name": "Molluscs",
-      "species": 340,
+      "species": 343,
       "percentage": 2.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Basidiomycota",
       "species": 260,
-      "percentage": 2.1,
+      "percentage": 2,
       "kingdom": "Fungi"
     },
     {
       "name": "Arachnids",
-      "species": 192,
+      "species": 193,
+      "percentage": 1.5,
+      "kingdom": "Animalia"
+    },
+    {
+      "name": "Mammals",
+      "species": 186,
       "percentage": 1.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 185,
+      "species": 186,
       "percentage": 1.5,
       "kingdom": "Chromista"
-    },
-    {
-      "name": "Mammals",
-      "species": 184,
-      "percentage": 1.5,
-      "kingdom": "Animalia"
     },
     {
       "name": "Ferns",
@@ -71,8 +71,8 @@
     },
     {
       "name": "Mosses",
-      "species": 144,
-      "percentage": 1.1,
+      "species": 153,
+      "percentage": 1.2,
       "kingdom": "Plantae"
     },
     {
@@ -89,7 +89,7 @@
     },
     {
       "name": "Other",
-      "species": 80,
+      "species": 81,
       "percentage": 0.6,
       "kingdom": "Plantae"
     },
@@ -121,28 +121,34 @@
       "name": "Other",
       "species": 1,
       "percentage": 0,
+      "kingdom": "Viruses"
+    },
+    {
+      "name": "Other",
+      "species": 1,
+      "percentage": 0,
       "kingdom": "incertae sedis"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Plantae",
-      "species": 6334,
+      "species": 6365,
       "percentage": 50.1
     },
     {
       "kingdom": "Animalia",
-      "species": 5411,
-      "percentage": 42.8
+      "species": 5430,
+      "percentage": 42.7
     },
     {
       "kingdom": "Fungi",
-      "species": 653,
+      "species": 661,
       "percentage": 5.2
     },
     {
       "kingdom": "Chromista",
-      "species": 185,
+      "species": 186,
       "percentage": 1.5
     },
     {
@@ -156,17 +162,22 @@
       "percentage": 0
     },
     {
+      "kingdom": "Viruses",
+      "species": 1,
+      "percentage": 0
+    },
+    {
       "kingdom": "incertae sedis",
       "species": 1,
       "percentage": 0
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 2857,
+    "uniqueGenera": 2871,
     "uniqueFamilies": 912,
     "uniqueOrders": 224,
     "uniqueClasses": 44,
     "uniquePhyla": 13,
-    "uniqueKingdoms": 7
+    "uniqueKingdoms": 8
   }
 }

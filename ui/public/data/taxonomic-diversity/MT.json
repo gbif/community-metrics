@@ -1,95 +1,95 @@
 {
   "countryCode": "MT",
   "countryName": "Malta",
-  "totalSpecies": 4400,
+  "totalSpecies": 4661,
   "groups": [
     {
+      "name": "Flowering Plants",
+      "species": 976,
+      "percentage": 20.9,
+      "kingdom": "Plantae"
+    },
+    {
       "name": "Other",
-      "species": 944,
-      "percentage": 21.5,
+      "species": 934,
+      "percentage": 20,
       "kingdom": "Animalia"
     },
     {
       "name": "Insects",
-      "species": 815,
-      "percentage": 18.5,
+      "species": 825,
+      "percentage": 17.7,
       "kingdom": "Animalia"
     },
     {
-      "name": "Flowering Plants",
-      "species": 780,
-      "percentage": 17.7,
-      "kingdom": "Plantae"
-    },
-    {
       "name": "Molluscs",
-      "species": 738,
+      "species": 782,
       "percentage": 16.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 534,
-      "percentage": 12.1,
+      "species": 528,
+      "percentage": 11.3,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 181,
-      "percentage": 4.1,
+      "species": 178,
+      "percentage": 3.8,
       "kingdom": "Chromista"
     },
     {
       "name": "Other",
-      "species": 94,
+      "species": 100,
       "percentage": 2.1,
       "kingdom": "Plantae"
     },
     {
       "name": "Arachnids",
-      "species": 84,
-      "percentage": 1.9,
+      "species": 86,
+      "percentage": 1.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Basidiomycota",
-      "species": 54,
+      "species": 57,
       "percentage": 1.2,
       "kingdom": "Fungi"
     },
     {
       "name": "Sac Fungi",
-      "species": 47,
+      "species": 50,
       "percentage": 1.1,
       "kingdom": "Fungi"
     },
     {
-      "name": "Other",
-      "species": 30,
-      "percentage": 0.7,
-      "kingdom": "Bacteria"
-    },
-    {
       "name": "Mosses",
-      "species": 29,
-      "percentage": 0.7,
+      "species": 46,
+      "percentage": 1,
       "kingdom": "Plantae"
     },
     {
+      "name": "Other",
+      "species": 29,
+      "percentage": 0.6,
+      "kingdom": "Bacteria"
+    },
+    {
       "name": "Mammals",
-      "species": 22,
+      "species": 21,
       "percentage": 0.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 21,
-      "percentage": 0.5,
+      "species": 20,
+      "percentage": 0.4,
       "kingdom": "Protozoa"
     },
     {
       "name": "Reptiles",
-      "species": 12,
+      "species": 13,
       "percentage": 0.3,
       "kingdom": "Animalia"
     },
@@ -106,53 +106,53 @@
       "kingdom": "Plantae"
     },
     {
+      "name": "Amphibians",
+      "species": 3,
+      "percentage": 0.1,
+      "kingdom": "Animalia"
+    },
+    {
       "name": "Other",
       "species": 3,
       "percentage": 0.1,
       "kingdom": "Fungi"
-    },
-    {
-      "name": "Amphibians",
-      "species": 2,
-      "percentage": 0,
-      "kingdom": "Animalia"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 3151,
-      "percentage": 71.6
+      "species": 3192,
+      "percentage": 68.5
     },
     {
       "kingdom": "Plantae",
-      "species": 913,
-      "percentage": 20.8
+      "species": 1132,
+      "percentage": 24.3
     },
     {
       "kingdom": "Chromista",
-      "species": 181,
-      "percentage": 4.1
+      "species": 178,
+      "percentage": 3.8
     },
     {
       "kingdom": "Fungi",
-      "species": 104,
+      "species": 110,
       "percentage": 2.4
     },
     {
       "kingdom": "Bacteria",
-      "species": 30,
-      "percentage": 0.7
+      "species": 29,
+      "percentage": 0.6
     },
     {
       "kingdom": "Protozoa",
-      "species": 21,
-      "percentage": 0.5
+      "species": 20,
+      "percentage": 0.4
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 1942,
-    "uniqueFamilies": 906,
+    "uniqueGenera": 1956,
+    "uniqueFamilies": 904,
     "uniqueOrders": 222,
     "uniqueClasses": 50,
     "uniquePhyla": 17,

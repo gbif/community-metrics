@@ -1,55 +1,61 @@
 {
   "countryCode": "AF",
   "countryName": "Afghanistan",
-  "totalSpecies": 4643,
+  "totalSpecies": 4759,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 2984,
-      "percentage": 64.3,
+      "species": 3088,
+      "percentage": 64.9,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
-      "species": 548,
-      "percentage": 11.8,
+      "species": 550,
+      "percentage": 11.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 371,
+      "species": 379,
       "percentage": 8,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 127,
+      "species": 128,
       "percentage": 2.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 106,
+      "species": 108,
       "percentage": 2.3,
       "kingdom": "Animalia"
     },
     {
       "name": "Mammals",
-      "species": 94,
-      "percentage": 2,
+      "species": 89,
+      "percentage": 1.9,
       "kingdom": "Animalia"
     },
     {
       "name": "Reptiles",
       "species": 82,
-      "percentage": 1.8,
+      "percentage": 1.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Sac Fungi",
-      "species": 79,
+      "species": 80,
       "percentage": 1.7,
       "kingdom": "Fungi"
+    },
+    {
+      "name": "Arachnids",
+      "species": 59,
+      "percentage": 1.2,
+      "kingdom": "Animalia"
     },
     {
       "name": "Basidiomycota",
@@ -58,32 +64,26 @@
       "kingdom": "Fungi"
     },
     {
-      "name": "Arachnids",
-      "species": 56,
-      "percentage": 1.2,
-      "kingdom": "Animalia"
-    },
-    {
-      "name": "Ferns",
+      "name": "Gymnosperms",
       "species": 30,
       "percentage": 0.6,
       "kingdom": "Plantae"
     },
     {
-      "name": "Other",
-      "species": 29,
-      "percentage": 0.6,
-      "kingdom": "Bacteria"
-    },
-    {
-      "name": "Gymnosperms",
+      "name": "Ferns",
       "species": 28,
       "percentage": 0.6,
       "kingdom": "Plantae"
     },
     {
+      "name": "Other",
+      "species": 28,
+      "percentage": 0.6,
+      "kingdom": "Bacteria"
+    },
+    {
       "name": "Mosses",
-      "species": 22,
+      "species": 23,
       "percentage": 0.5,
       "kingdom": "Plantae"
     },
@@ -121,22 +121,22 @@
   "kingdomSummaries": [
     {
       "kingdom": "Plantae",
-      "species": 3075,
-      "percentage": 66.2
+      "species": 3180,
+      "percentage": 66.8
     },
     {
       "kingdom": "Animalia",
-      "species": 1394,
-      "percentage": 30
+      "species": 1405,
+      "percentage": 29.5
     },
     {
       "kingdom": "Fungi",
-      "species": 138,
-      "percentage": 3
+      "species": 139,
+      "percentage": 2.9
     },
     {
       "kingdom": "Bacteria",
-      "species": 29,
+      "species": 28,
       "percentage": 0.6
     },
     {
@@ -151,10 +151,10 @@
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 931,
-    "uniqueFamilies": 341,
-    "uniqueOrders": 92,
-    "uniqueClasses": 23,
+    "uniqueGenera": 937,
+    "uniqueFamilies": 345,
+    "uniqueOrders": 91,
+    "uniqueClasses": 22,
     "uniquePhyla": 11,
     "uniqueKingdoms": 6
   }

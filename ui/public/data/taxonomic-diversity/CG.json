@@ -1,48 +1,48 @@
 {
   "countryCode": "CG",
   "countryName": "Congo",
-  "totalSpecies": 7520,
+  "totalSpecies": 7541,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 2896,
-      "percentage": 38.5,
+      "species": 2886,
+      "percentage": 38.3,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
       "species": 1691,
-      "percentage": 22.5,
+      "percentage": 22.4,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 1229,
-      "percentage": 16.3,
+      "species": 1237,
+      "percentage": 16.4,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 629,
-      "percentage": 8.4,
+      "species": 640,
+      "percentage": 8.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 269,
+      "species": 271,
       "percentage": 3.6,
       "kingdom": "Animalia"
     },
     {
-      "name": "Reptiles",
-      "species": 147,
+      "name": "Mammals",
+      "species": 148,
       "percentage": 2,
       "kingdom": "Animalia"
     },
     {
-      "name": "Mammals",
-      "species": 142,
-      "percentage": 1.9,
+      "name": "Reptiles",
+      "species": 148,
+      "percentage": 2,
       "kingdom": "Animalia"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "name": "Ferns",
-      "species": 96,
+      "species": 95,
       "percentage": 1.3,
       "kingdom": "Plantae"
     },
@@ -71,8 +71,8 @@
     },
     {
       "name": "Arachnids",
-      "species": 55,
-      "percentage": 0.7,
+      "species": 57,
+      "percentage": 0.8,
       "kingdom": "Animalia"
     },
     {
@@ -101,6 +101,12 @@
     },
     {
       "name": "Other",
+      "species": 2,
+      "percentage": 0,
+      "kingdom": "Viruses"
+    },
+    {
+      "name": "Other",
       "species": 1,
       "percentage": 0,
       "kingdom": "Bacteria"
@@ -115,13 +121,13 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 4260,
-      "percentage": 56.6
+      "species": 4290,
+      "percentage": 56.9
     },
     {
       "kingdom": "Plantae",
-      "species": 3025,
-      "percentage": 40.2
+      "species": 3014,
+      "percentage": 40
     },
     {
       "kingdom": "Chromista",
@@ -132,6 +138,11 @@
       "kingdom": "Fungi",
       "species": 110,
       "percentage": 1.5
+    },
+    {
+      "kingdom": "Viruses",
+      "species": 2,
+      "percentage": 0
     },
     {
       "kingdom": "Bacteria",
@@ -145,11 +156,11 @@
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 2192,
-    "uniqueFamilies": 721,
-    "uniqueOrders": 183,
+    "uniqueGenera": 2203,
+    "uniqueFamilies": 726,
+    "uniqueOrders": 184,
     "uniqueClasses": 39,
     "uniquePhyla": 11,
-    "uniqueKingdoms": 6
+    "uniqueKingdoms": 7
   }
 }

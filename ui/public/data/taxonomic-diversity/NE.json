@@ -1,18 +1,18 @@
 {
   "countryCode": "NE",
   "countryName": "Niger",
-  "totalSpecies": 2498,
+  "totalSpecies": 2496,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 1289,
-      "percentage": 51.6,
+      "species": 1296,
+      "percentage": 51.9,
       "kingdom": "Plantae"
     },
     {
       "name": "Birds",
-      "species": 435,
-      "percentage": 17.4,
+      "species": 438,
+      "percentage": 17.5,
       "kingdom": "Animalia"
     },
     {
@@ -23,8 +23,8 @@
     },
     {
       "name": "Other",
-      "species": 184,
-      "percentage": 7.4,
+      "species": 176,
+      "percentage": 7.1,
       "kingdom": "Animalia"
     },
     {
@@ -35,14 +35,20 @@
     },
     {
       "name": "Reptiles",
-      "species": 72,
+      "species": 73,
       "percentage": 2.9,
       "kingdom": "Animalia"
     },
     {
+      "name": "Other",
+      "species": 20,
+      "percentage": 0.8,
+      "kingdom": "Plantae"
+    },
+    {
       "name": "Molluscs",
-      "species": 26,
-      "percentage": 1,
+      "species": 19,
+      "percentage": 0.8,
       "kingdom": "Animalia"
     },
     {
@@ -52,22 +58,10 @@
       "kingdom": "Plantae"
     },
     {
-      "name": "Other",
-      "species": 18,
-      "percentage": 0.7,
-      "kingdom": "Plantae"
-    },
-    {
       "name": "Arachnids",
       "species": 15,
       "percentage": 0.6,
       "kingdom": "Animalia"
-    },
-    {
-      "name": "Other",
-      "species": 14,
-      "percentage": 0.6,
-      "kingdom": "Chromista"
     },
     {
       "name": "Amphibians",
@@ -77,21 +71,27 @@
     },
     {
       "name": "Other",
+      "species": 13,
+      "percentage": 0.5,
+      "kingdom": "Chromista"
+    },
+    {
+      "name": "Other",
       "species": 7,
       "percentage": 0.3,
       "kingdom": "Bacteria"
+    },
+    {
+      "name": "Sac Fungi",
+      "species": 6,
+      "percentage": 0.2,
+      "kingdom": "Fungi"
     },
     {
       "name": "Ferns",
       "species": 5,
       "percentage": 0.2,
       "kingdom": "Plantae"
-    },
-    {
-      "name": "Sac Fungi",
-      "species": 5,
-      "percentage": 0.2,
-      "kingdom": "Fungi"
     },
     {
       "name": "Basidiomycota",
@@ -103,22 +103,22 @@
   "kingdomSummaries": [
     {
       "kingdom": "Plantae",
-      "species": 1331,
-      "percentage": 53.3
+      "species": 1340,
+      "percentage": 53.7
     },
     {
       "kingdom": "Animalia",
-      "species": 1137,
-      "percentage": 45.5
+      "species": 1126,
+      "percentage": 45.1
     },
     {
       "kingdom": "Chromista",
-      "species": 14,
-      "percentage": 0.6
+      "species": 13,
+      "percentage": 0.5
     },
     {
       "kingdom": "Fungi",
-      "species": 9,
+      "species": 10,
       "percentage": 0.4
     },
     {
@@ -128,9 +128,9 @@
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 720,
-    "uniqueFamilies": 302,
-    "uniqueOrders": 93,
+    "uniqueGenera": 704,
+    "uniqueFamilies": 292,
+    "uniqueOrders": 89,
     "uniqueClasses": 23,
     "uniquePhyla": 10,
     "uniqueKingdoms": 5

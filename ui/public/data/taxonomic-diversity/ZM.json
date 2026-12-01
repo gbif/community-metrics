@@ -1,42 +1,42 @@
 {
   "countryCode": "ZM",
   "countryName": "Zambia",
-  "totalSpecies": 11807,
+  "totalSpecies": 11776,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 4899,
-      "percentage": 41.5,
+      "species": 4940,
+      "percentage": 41.9,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
-      "species": 4023,
-      "percentage": 34.1,
+      "species": 3953,
+      "percentage": 33.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 838,
-      "percentage": 7.1,
+      "species": 843,
+      "percentage": 7.2,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 651,
-      "percentage": 5.5,
+      "species": 655,
+      "percentage": 5.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Mammals",
-      "species": 268,
+      "species": 272,
       "percentage": 2.3,
       "kingdom": "Animalia"
     },
     {
       "name": "Arachnids",
-      "species": 231,
-      "percentage": 2,
+      "species": 207,
+      "percentage": 1.8,
       "kingdom": "Animalia"
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "name": "Basidiomycota",
-      "species": 175,
+      "species": 177,
       "percentage": 1.5,
       "kingdom": "Fungi"
     },
@@ -59,7 +59,7 @@
     },
     {
       "name": "Ferns",
-      "species": 106,
+      "species": 107,
       "percentage": 0.9,
       "kingdom": "Plantae"
     },
@@ -71,33 +71,33 @@
     },
     {
       "name": "Molluscs",
-      "species": 96,
+      "species": 98,
       "percentage": 0.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 57,
+      "species": 58,
       "percentage": 0.5,
       "kingdom": "Plantae"
     },
     {
       "name": "Mosses",
-      "species": 40,
+      "species": 38,
       "percentage": 0.3,
       "kingdom": "Plantae"
+    },
+    {
+      "name": "Other",
+      "species": 9,
+      "percentage": 0.1,
+      "kingdom": "Bacteria"
     },
     {
       "name": "Gymnosperms",
       "species": 6,
       "percentage": 0.1,
       "kingdom": "Plantae"
-    },
-    {
-      "name": "Other",
-      "species": 6,
-      "percentage": 0.1,
-      "kingdom": "Bacteria"
     },
     {
       "name": "Other",
@@ -116,27 +116,33 @@
       "species": 2,
       "percentage": 0,
       "kingdom": "Protozoa"
+    },
+    {
+      "name": "Other",
+      "species": 2,
+      "percentage": 0,
+      "kingdom": "Viruses"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 6411,
-      "percentage": 54.3
+      "species": 6332,
+      "percentage": 53.8
     },
     {
       "kingdom": "Plantae",
-      "species": 5108,
-      "percentage": 43.3
+      "species": 5149,
+      "percentage": 43.7
     },
     {
       "kingdom": "Fungi",
-      "species": 278,
+      "species": 280,
       "percentage": 2.4
     },
     {
       "kingdom": "Bacteria",
-      "species": 6,
+      "species": 9,
       "percentage": 0.1
     },
     {
@@ -148,14 +154,19 @@
       "kingdom": "Protozoa",
       "species": 2,
       "percentage": 0
+    },
+    {
+      "kingdom": "Viruses",
+      "species": 2,
+      "percentage": 0
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 3070,
-    "uniqueFamilies": 566,
+    "uniqueGenera": 3018,
+    "uniqueFamilies": 561,
     "uniqueOrders": 114,
     "uniqueClasses": 27,
     "uniquePhyla": 9,
-    "uniqueKingdoms": 6
+    "uniqueKingdoms": 7
   }
 }

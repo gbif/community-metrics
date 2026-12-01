@@ -1,61 +1,61 @@
 {
   "countryCode": "LR",
   "countryName": "Liberia",
-  "totalSpecies": 6515,
+  "totalSpecies": 6529,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 2373,
-      "percentage": 36.4,
+      "species": 2384,
+      "percentage": 36.5,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
-      "species": 1482,
-      "percentage": 22.7,
+      "species": 1487,
+      "percentage": 22.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 894,
+      "species": 893,
       "percentage": 13.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 551,
-      "percentage": 8.5,
+      "species": 550,
+      "percentage": 8.4,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 311,
+      "species": 312,
       "percentage": 4.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Mammals",
-      "species": 174,
-      "percentage": 2.7,
+      "species": 173,
+      "percentage": 2.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 150,
-      "percentage": 2.3,
+      "species": 146,
+      "percentage": 2.2,
       "kingdom": "Bacteria"
-    },
-    {
-      "name": "Ferns",
-      "species": 112,
-      "percentage": 1.7,
-      "kingdom": "Plantae"
     },
     {
       "name": "Reptiles",
       "species": 112,
       "percentage": 1.7,
       "kingdom": "Animalia"
+    },
+    {
+      "name": "Ferns",
+      "species": 111,
+      "percentage": 1.7,
+      "kingdom": "Plantae"
     },
     {
       "name": "Amphibians",
@@ -65,14 +65,14 @@
     },
     {
       "name": "Arachnids",
-      "species": 62,
+      "species": 63,
       "percentage": 1,
       "kingdom": "Animalia"
     },
     {
       "name": "Basidiomycota",
-      "species": 53,
-      "percentage": 0.8,
+      "species": 56,
+      "percentage": 0.9,
       "kingdom": "Fungi"
     },
     {
@@ -101,7 +101,7 @@
     },
     {
       "name": "Mosses",
-      "species": 14,
+      "species": 16,
       "percentage": 0.2,
       "kingdom": "Plantae"
     },
@@ -116,33 +116,27 @@
       "species": 1,
       "percentage": 0,
       "kingdom": "Viruses"
-    },
-    {
-      "name": "Other",
-      "species": 1,
-      "percentage": 0,
-      "kingdom": "incertae sedis"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 3667,
-      "percentage": 56.3
+      "species": 3671,
+      "percentage": 56.2
     },
     {
       "kingdom": "Plantae",
-      "species": 2544,
-      "percentage": 39
+      "species": 2556,
+      "percentage": 39.1
     },
     {
       "kingdom": "Bacteria",
-      "species": 150,
-      "percentage": 2.3
+      "species": 146,
+      "percentage": 2.2
     },
     {
       "kingdom": "Fungi",
-      "species": 91,
+      "species": 94,
       "percentage": 1.4
     },
     {
@@ -164,19 +158,14 @@
       "kingdom": "Viruses",
       "species": 1,
       "percentage": 0
-    },
-    {
-      "kingdom": "incertae sedis",
-      "species": 1,
-      "percentage": 0
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 2042,
+    "uniqueGenera": 2049,
     "uniqueFamilies": 724,
     "uniqueOrders": 194,
     "uniqueClasses": 37,
-    "uniquePhyla": 18,
-    "uniqueKingdoms": 9
+    "uniquePhyla": 17,
+    "uniqueKingdoms": 8
   }
 }

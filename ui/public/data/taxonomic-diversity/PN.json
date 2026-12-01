@@ -1,30 +1,30 @@
 {
   "countryCode": "PN",
   "countryName": "Pitcairn",
-  "totalSpecies": 962,
+  "totalSpecies": 968,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 233,
-      "percentage": 24.2,
+      "species": 235,
+      "percentage": 24.3,
       "kingdom": "Plantae"
     },
     {
       "name": "Other",
-      "species": 202,
+      "species": 203,
       "percentage": 21,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
       "species": 147,
-      "percentage": 15.3,
+      "percentage": 15.2,
       "kingdom": "Chromista"
     },
     {
       "name": "Molluscs",
-      "species": 78,
-      "percentage": 8.1,
+      "species": 80,
+      "percentage": 8.3,
       "kingdom": "Animalia"
     },
     {
@@ -35,8 +35,8 @@
     },
     {
       "name": "Birds",
-      "species": 52,
-      "percentage": 5.4,
+      "species": 54,
+      "percentage": 5.6,
       "kingdom": "Animalia"
     },
     {
@@ -44,12 +44,6 @@
       "species": 29,
       "percentage": 3,
       "kingdom": "Plantae"
-    },
-    {
-      "name": "Other",
-      "species": 26,
-      "percentage": 2.7,
-      "kingdom": "Protozoa"
     },
     {
       "name": "Other",
@@ -64,6 +58,12 @@
       "kingdom": "Fungi"
     },
     {
+      "name": "Other",
+      "species": 23,
+      "percentage": 2.4,
+      "kingdom": "Protozoa"
+    },
+    {
       "name": "Basidiomycota",
       "species": 21,
       "percentage": 2.2,
@@ -72,19 +72,25 @@
     {
       "name": "Insects",
       "species": 15,
-      "percentage": 1.6,
+      "percentage": 1.5,
+      "kingdom": "Animalia"
+    },
+    {
+      "name": "Reptiles",
+      "species": 9,
+      "percentage": 0.9,
       "kingdom": "Animalia"
     },
     {
       "name": "Mosses",
-      "species": 9,
-      "percentage": 0.9,
+      "species": 8,
+      "percentage": 0.8,
       "kingdom": "Plantae"
     },
     {
-      "name": "Reptiles",
-      "species": 8,
-      "percentage": 0.8,
+      "name": "Mammals",
+      "species": 6,
+      "percentage": 0.6,
       "kingdom": "Animalia"
     },
     {
@@ -94,9 +100,9 @@
       "kingdom": "Fungi"
     },
     {
-      "name": "Mammals",
-      "species": 5,
-      "percentage": 0.5,
+      "name": "Arachnids",
+      "species": 3,
+      "percentage": 0.3,
       "kingdom": "Animalia"
     },
     {
@@ -104,29 +110,23 @@
       "species": 3,
       "percentage": 0.3,
       "kingdom": "Plantae"
-    },
-    {
-      "name": "Arachnids",
-      "species": 2,
-      "percentage": 0.2,
-      "kingdom": "Animalia"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 362,
-      "percentage": 37.6
+      "species": 370,
+      "percentage": 38.2
     },
     {
       "kingdom": "Plantae",
-      "species": 299,
-      "percentage": 31.1
+      "species": 300,
+      "percentage": 31
     },
     {
       "kingdom": "Chromista",
       "species": 147,
-      "percentage": 15.3
+      "percentage": 15.2
     },
     {
       "kingdom": "Bacteria",
@@ -140,14 +140,14 @@
     },
     {
       "kingdom": "Protozoa",
-      "species": 26,
-      "percentage": 2.7
+      "species": 23,
+      "percentage": 2.4
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 243,
-    "uniqueFamilies": 157,
-    "uniqueOrders": 62,
+    "uniqueGenera": 250,
+    "uniqueFamilies": 162,
+    "uniqueOrders": 64,
     "uniqueClasses": 22,
     "uniquePhyla": 11,
     "uniqueKingdoms": 6

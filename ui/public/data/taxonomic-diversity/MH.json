@@ -1,47 +1,47 @@
 {
   "countryCode": "MH",
   "countryName": "Marshall Islands",
-  "totalSpecies": 5355,
+  "totalSpecies": 5367,
   "groups": [
     {
       "name": "Other",
-      "species": 2716,
-      "percentage": 50.7,
+      "species": 2718,
+      "percentage": 50.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 1629,
-      "percentage": 30.4,
+      "species": 1627,
+      "percentage": 30.3,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 381,
+      "species": 380,
       "percentage": 7.1,
       "kingdom": "Chromista"
     },
     {
       "name": "Other",
-      "species": 206,
+      "species": 205,
       "percentage": 3.8,
       "kingdom": "Plantae"
     },
     {
       "name": "Flowering Plants",
-      "species": 112,
-      "percentage": 2.1,
+      "species": 116,
+      "percentage": 2.2,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
-      "species": 93,
-      "percentage": 1.7,
+      "species": 95,
+      "percentage": 1.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 84,
+      "species": 87,
       "percentage": 1.6,
       "kingdom": "Animalia"
     },
@@ -65,8 +65,14 @@
     },
     {
       "name": "Arachnids",
-      "species": 14,
+      "species": 17,
       "percentage": 0.3,
+      "kingdom": "Animalia"
+    },
+    {
+      "name": "Mammals",
+      "species": 12,
+      "percentage": 0.2,
       "kingdom": "Animalia"
     },
     {
@@ -74,12 +80,6 @@
       "species": 11,
       "percentage": 0.2,
       "kingdom": "Plantae"
-    },
-    {
-      "name": "Mammals",
-      "species": 10,
-      "percentage": 0.2,
-      "kingdom": "Animalia"
     },
     {
       "name": "Basidiomycota",
@@ -103,18 +103,18 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 4572,
+      "species": 4582,
       "percentage": 85.4
     },
     {
       "kingdom": "Chromista",
-      "species": 381,
+      "species": 380,
       "percentage": 7.1
     },
     {
       "kingdom": "Plantae",
-      "species": 333,
-      "percentage": 6.2
+      "species": 336,
+      "percentage": 6.3
     },
     {
       "kingdom": "Bacteria",
@@ -133,9 +133,9 @@
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 2034,
-    "uniqueFamilies": 768,
-    "uniqueOrders": 190,
+    "uniqueGenera": 2043,
+    "uniqueFamilies": 771,
+    "uniqueOrders": 192,
     "uniqueClasses": 43,
     "uniquePhyla": 13,
     "uniqueKingdoms": 6

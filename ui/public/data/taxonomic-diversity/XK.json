@@ -1,30 +1,30 @@
 {
   "countryCode": "XK",
   "countryName": "Kosovo",
-  "totalSpecies": 4125,
+  "totalSpecies": 4143,
   "groups": [
     {
       "name": "Insects",
-      "species": 2013,
-      "percentage": 48.8,
+      "species": 2019,
+      "percentage": 48.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 885,
+      "species": 891,
       "percentage": 21.5,
       "kingdom": "Plantae"
     },
     {
       "name": "Birds",
-      "species": 503,
-      "percentage": 12.2,
+      "species": 498,
+      "percentage": 12,
       "kingdom": "Animalia"
     },
     {
       "name": "Sac Fungi",
-      "species": 293,
-      "percentage": 7.1,
+      "species": 301,
+      "percentage": 7.3,
       "kingdom": "Fungi"
     },
     {
@@ -35,14 +35,14 @@
     },
     {
       "name": "Other",
-      "species": 91,
-      "percentage": 2.2,
+      "species": 89,
+      "percentage": 2.1,
       "kingdom": "Animalia"
     },
     {
       "name": "Basidiomycota",
-      "species": 79,
-      "percentage": 1.9,
+      "species": 81,
+      "percentage": 2,
       "kingdom": "Fungi"
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "name": "Mosses",
-      "species": 4,
+      "species": 6,
       "percentage": 0.1,
       "kingdom": "Plantae"
     },
@@ -104,23 +104,29 @@
       "species": 1,
       "percentage": 0,
       "kingdom": "Bacteria"
+    },
+    {
+      "name": "Other",
+      "species": 1,
+      "percentage": 0,
+      "kingdom": "Viruses"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 2837,
-      "percentage": 68.8
+      "species": 2836,
+      "percentage": 68.5
     },
     {
       "kingdom": "Plantae",
-      "species": 913,
-      "percentage": 22.1
+      "species": 921,
+      "percentage": 22.2
     },
     {
       "kingdom": "Fungi",
-      "species": 372,
-      "percentage": 9
+      "species": 382,
+      "percentage": 9.2
     },
     {
       "kingdom": "Chromista",
@@ -131,14 +137,19 @@
       "kingdom": "Bacteria",
       "species": 1,
       "percentage": 0
+    },
+    {
+      "kingdom": "Viruses",
+      "species": 1,
+      "percentage": 0
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 1547,
-    "uniqueFamilies": 396,
+    "uniqueGenera": 1549,
+    "uniqueFamilies": 395,
     "uniqueOrders": 92,
     "uniqueClasses": 18,
     "uniquePhyla": 5,
-    "uniqueKingdoms": 5
+    "uniqueKingdoms": 6
   }
 }

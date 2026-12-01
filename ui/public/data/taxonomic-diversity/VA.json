@@ -1,31 +1,43 @@
 {
   "countryCode": "VA",
   "countryName": "Holy See",
-  "totalSpecies": 362,
+  "totalSpecies": 370,
   "groups": [
     {
       "name": "Insects",
-      "species": 238,
-      "percentage": 65.7,
+      "species": 239,
+      "percentage": 64.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 56,
-      "percentage": 15.5,
+      "species": 54,
+      "percentage": 14.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 35,
-      "percentage": 9.7,
+      "species": 41,
+      "percentage": 11.1,
       "kingdom": "Plantae"
     },
     {
       "name": "Arachnids",
       "species": 28,
-      "percentage": 7.7,
+      "percentage": 7.6,
       "kingdom": "Animalia"
+    },
+    {
+      "name": "Molluscs",
+      "species": 2,
+      "percentage": 0.5,
+      "kingdom": "Animalia"
+    },
+    {
+      "name": "Other",
+      "species": 2,
+      "percentage": 0.5,
+      "kingdom": "Plantae"
     },
     {
       "name": "Ferns",
@@ -46,12 +58,6 @@
       "kingdom": "Animalia"
     },
     {
-      "name": "Other",
-      "species": 1,
-      "percentage": 0.3,
-      "kingdom": "Plantae"
-    },
-    {
       "name": "Reptiles",
       "species": 1,
       "percentage": 0.3,
@@ -61,21 +67,21 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 324,
-      "percentage": 89.5
+      "species": 325,
+      "percentage": 87.8
     },
     {
       "kingdom": "Plantae",
-      "species": 38,
-      "percentage": 10.5
+      "species": 45,
+      "percentage": 12.2
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 75,
-    "uniqueFamilies": 39,
-    "uniqueOrders": 21,
-    "uniqueClasses": 5,
-    "uniquePhyla": 3,
+    "uniqueGenera": 77,
+    "uniqueFamilies": 41,
+    "uniqueOrders": 22,
+    "uniqueClasses": 6,
+    "uniquePhyla": 4,
     "uniqueKingdoms": 2
   }
 }

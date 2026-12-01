@@ -1,23 +1,23 @@
 {
   "countryCode": "DJ",
   "countryName": "Djibouti",
-  "totalSpecies": 1825,
+  "totalSpecies": 1831,
   "groups": [
     {
       "name": "Other",
-      "species": 605,
+      "species": 608,
       "percentage": 33.2,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 397,
-      "percentage": 21.8,
+      "species": 402,
+      "percentage": 22,
       "kingdom": "Plantae"
     },
     {
       "name": "Birds",
-      "species": 316,
+      "species": 317,
       "percentage": 17.3,
       "kingdom": "Animalia"
     },
@@ -29,8 +29,8 @@
     },
     {
       "name": "Insects",
-      "species": 78,
-      "percentage": 4.3,
+      "species": 76,
+      "percentage": 4.2,
       "kingdom": "Animalia"
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Reptiles",
       "species": 32,
-      "percentage": 1.8,
+      "percentage": 1.7,
       "kingdom": "Animalia"
     },
     {
@@ -73,12 +73,6 @@
       "name": "Other",
       "species": 3,
       "percentage": 0.2,
-      "kingdom": "Bacteria"
-    },
-    {
-      "name": "Other",
-      "species": 3,
-      "percentage": 0.2,
       "kingdom": "Chromista"
     },
     {
@@ -94,6 +88,12 @@
       "kingdom": "Plantae"
     },
     {
+      "name": "Other",
+      "species": 2,
+      "percentage": 0.1,
+      "kingdom": "Bacteria"
+    },
+    {
       "name": "Sac Fungi",
       "species": 1,
       "percentage": 0.1,
@@ -103,18 +103,13 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 1392,
-      "percentage": 76.3
+      "species": 1394,
+      "percentage": 76.1
     },
     {
       "kingdom": "Plantae",
-      "species": 424,
-      "percentage": 23.2
-    },
-    {
-      "kingdom": "Bacteria",
-      "species": 3,
-      "percentage": 0.2
+      "species": 429,
+      "percentage": 23.4
     },
     {
       "kingdom": "Chromista",
@@ -125,12 +120,17 @@
       "kingdom": "Fungi",
       "species": 3,
       "percentage": 0.2
+    },
+    {
+      "kingdom": "Bacteria",
+      "species": 2,
+      "percentage": 0.1
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 926,
-    "uniqueFamilies": 452,
-    "uniqueOrders": 144,
+    "uniqueGenera": 928,
+    "uniqueFamilies": 454,
+    "uniqueOrders": 143,
     "uniqueClasses": 37,
     "uniquePhyla": 11,
     "uniqueKingdoms": 5

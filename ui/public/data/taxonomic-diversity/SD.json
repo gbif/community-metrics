@@ -1,85 +1,73 @@
 {
   "countryCode": "SD",
   "countryName": "Sudan",
-  "totalSpecies": 4744,
+  "totalSpecies": 4699,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 1495,
-      "percentage": 31.5,
+      "species": 1613,
+      "percentage": 34.3,
       "kingdom": "Plantae"
     },
     {
       "name": "Other",
       "species": 1062,
-      "percentage": 22.4,
+      "percentage": 22.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Insects",
-      "species": 537,
-      "percentage": 11.3,
+      "species": 540,
+      "percentage": 11.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 503,
-      "percentage": 10.6,
+      "species": 517,
+      "percentage": 11,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 357,
-      "percentage": 7.5,
+      "species": 359,
+      "percentage": 7.6,
       "kingdom": "Animalia"
     },
     {
-      "name": "Basidiomycota",
-      "species": 185,
-      "percentage": 3.9,
-      "kingdom": "Fungi"
-    },
-    {
       "name": "Mammals",
-      "species": 145,
+      "species": 144,
       "percentage": 3.1,
       "kingdom": "Animalia"
     },
     {
       "name": "Arachnids",
-      "species": 109,
+      "species": 110,
       "percentage": 2.3,
       "kingdom": "Animalia"
     },
     {
-      "name": "Other",
-      "species": 92,
-      "percentage": 1.9,
-      "kingdom": "Chromista"
-    },
-    {
       "name": "Reptiles",
-      "species": 92,
-      "percentage": 1.9,
+      "species": 97,
+      "percentage": 2.1,
       "kingdom": "Animalia"
     },
     {
+      "name": "Other",
+      "species": 92,
+      "percentage": 2,
+      "kingdom": "Chromista"
+    },
+    {
       "name": "Sac Fungi",
-      "species": 73,
-      "percentage": 1.5,
+      "species": 56,
+      "percentage": 1.2,
       "kingdom": "Fungi"
     },
     {
       "name": "Ferns",
-      "species": 28,
+      "species": 29,
       "percentage": 0.6,
       "kingdom": "Plantae"
-    },
-    {
-      "name": "Other",
-      "species": 21,
-      "percentage": 0.4,
-      "kingdom": "Bacteria"
     },
     {
       "name": "Amphibians",
@@ -89,21 +77,27 @@
     },
     {
       "name": "Other",
-      "species": 12,
+      "species": 19,
+      "percentage": 0.4,
+      "kingdom": "Bacteria"
+    },
+    {
+      "name": "Basidiomycota",
+      "species": 14,
+      "percentage": 0.3,
+      "kingdom": "Fungi"
+    },
+    {
+      "name": "Other",
+      "species": 13,
       "percentage": 0.3,
       "kingdom": "Plantae"
     },
     {
       "name": "Mosses",
-      "species": 6,
-      "percentage": 0.1,
+      "species": 10,
+      "percentage": 0.2,
       "kingdom": "Plantae"
-    },
-    {
-      "name": "Other",
-      "species": 3,
-      "percentage": 0.1,
-      "kingdom": "Protozoa"
     },
     {
       "name": "Gymnosperms",
@@ -121,33 +115,28 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 2825,
-      "percentage": 59.5
+      "species": 2849,
+      "percentage": 60.6
     },
     {
       "kingdom": "Plantae",
-      "species": 1543,
-      "percentage": 32.5
-    },
-    {
-      "kingdom": "Fungi",
-      "species": 258,
-      "percentage": 5.4
+      "species": 1667,
+      "percentage": 35.5
     },
     {
       "kingdom": "Chromista",
       "species": 92,
-      "percentage": 1.9
+      "percentage": 2
+    },
+    {
+      "kingdom": "Fungi",
+      "species": 70,
+      "percentage": 1.5
     },
     {
       "kingdom": "Bacteria",
-      "species": 21,
+      "species": 19,
       "percentage": 0.4
-    },
-    {
-      "kingdom": "Protozoa",
-      "species": 3,
-      "percentage": 0.1
     },
     {
       "kingdom": "Viruses",
@@ -156,11 +145,11 @@
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 1707,
-    "uniqueFamilies": 784,
-    "uniqueOrders": 196,
+    "uniqueGenera": 1715,
+    "uniqueFamilies": 780,
+    "uniqueOrders": 195,
     "uniqueClasses": 42,
     "uniquePhyla": 13,
-    "uniqueKingdoms": 7
+    "uniqueKingdoms": 6
   }
 }

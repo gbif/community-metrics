@@ -1,35 +1,35 @@
 {
   "countryCode": "GM",
   "countryName": "Gambia",
-  "totalSpecies": 3284,
+  "totalSpecies": 3329,
   "groups": [
     {
       "name": "Insects",
-      "species": 1151,
-      "percentage": 35,
+      "species": 1148,
+      "percentage": 34.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 687,
-      "percentage": 20.9,
+      "species": 722,
+      "percentage": 21.7,
       "kingdom": "Plantae"
     },
     {
       "name": "Birds",
-      "species": 613,
-      "percentage": 18.7,
+      "species": 610,
+      "percentage": 18.3,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 415,
-      "percentage": 12.6,
+      "species": 422,
+      "percentage": 12.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 147,
+      "species": 151,
       "percentage": 4.5,
       "kingdom": "Animalia"
     },
@@ -41,8 +41,8 @@
     },
     {
       "name": "Mammals",
-      "species": 64,
-      "percentage": 1.9,
+      "species": 66,
+      "percentage": 2,
       "kingdom": "Animalia"
     },
     {
@@ -94,6 +94,12 @@
       "kingdom": "Chromista"
     },
     {
+      "name": "Mosses",
+      "species": 3,
+      "percentage": 0.1,
+      "kingdom": "Plantae"
+    },
+    {
       "name": "Other",
       "species": 1,
       "percentage": 0,
@@ -103,13 +109,13 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 2551,
-      "percentage": 77.7
+      "species": 2558,
+      "percentage": 76.8
     },
     {
       "kingdom": "Plantae",
-      "species": 698,
-      "percentage": 21.3
+      "species": 736,
+      "percentage": 22.1
     },
     {
       "kingdom": "Fungi",
@@ -133,10 +139,10 @@
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 1666,
-    "uniqueFamilies": 584,
+    "uniqueGenera": 1673,
+    "uniqueFamilies": 587,
     "uniqueOrders": 147,
-    "uniqueClasses": 30,
+    "uniqueClasses": 31,
     "uniquePhyla": 8,
     "uniqueKingdoms": 6
   }

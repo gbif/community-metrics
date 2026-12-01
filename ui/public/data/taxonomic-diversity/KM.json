@@ -1,35 +1,35 @@
 {
   "countryCode": "KM",
   "countryName": "Comoros",
-  "totalSpecies": 3767,
+  "totalSpecies": 3799,
   "groups": [
     {
       "name": "Other",
-      "species": 1319,
-      "percentage": 35,
+      "species": 1349,
+      "percentage": 35.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 831,
-      "percentage": 22.1,
+      "species": 829,
+      "percentage": 21.8,
       "kingdom": "Plantae"
     },
     {
       "name": "Molluscs",
-      "species": 458,
-      "percentage": 12.2,
+      "species": 459,
+      "percentage": 12.1,
       "kingdom": "Animalia"
     },
     {
       "name": "Insects",
-      "species": 389,
-      "percentage": 10.3,
+      "species": 385,
+      "percentage": 10.1,
       "kingdom": "Animalia"
     },
     {
       "name": "Mosses",
-      "species": 171,
+      "species": 172,
       "percentage": 4.5,
       "kingdom": "Plantae"
     },
@@ -46,20 +46,20 @@
       "kingdom": "Plantae"
     },
     {
-      "name": "Birds",
-      "species": 113,
-      "percentage": 3,
-      "kingdom": "Animalia"
-    },
-    {
       "name": "Other",
-      "species": 111,
-      "percentage": 2.9,
+      "species": 114,
+      "percentage": 3,
       "kingdom": "Plantae"
     },
     {
+      "name": "Birds",
+      "species": 108,
+      "percentage": 2.8,
+      "kingdom": "Animalia"
+    },
+    {
       "name": "Reptiles",
-      "species": 34,
+      "species": 36,
       "percentage": 0.9,
       "kingdom": "Animalia"
     },
@@ -71,13 +71,19 @@
     },
     {
       "name": "Other",
-      "species": 27,
+      "species": 28,
       "percentage": 0.7,
       "kingdom": "Chromista"
     },
     {
+      "name": "Other",
+      "species": 7,
+      "percentage": 0.2,
+      "kingdom": "Viruses"
+    },
+    {
       "name": "Sac Fungi",
-      "species": 8,
+      "species": 7,
       "percentage": 0.2,
       "kingdom": "Fungi"
     },
@@ -98,50 +104,44 @@
       "species": 1,
       "percentage": 0,
       "kingdom": "Plantae"
-    },
-    {
-      "name": "Other",
-      "species": 1,
-      "percentage": 0,
-      "kingdom": "Viruses"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 2485,
+      "species": 2509,
       "percentage": 66
     },
     {
       "kingdom": "Plantae",
-      "species": 1243,
-      "percentage": 33
+      "species": 1245,
+      "percentage": 32.8
     },
     {
       "kingdom": "Chromista",
-      "species": 27,
+      "species": 28,
       "percentage": 0.7
     },
     {
       "kingdom": "Fungi",
-      "species": 9,
+      "species": 8,
+      "percentage": 0.2
+    },
+    {
+      "kingdom": "Viruses",
+      "species": 7,
       "percentage": 0.2
     },
     {
       "kingdom": "Bacteria",
       "species": 2,
       "percentage": 0.1
-    },
-    {
-      "kingdom": "Viruses",
-      "species": 1,
-      "percentage": 0
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 1419,
-    "uniqueFamilies": 564,
-    "uniqueOrders": 159,
+    "uniqueGenera": 1423,
+    "uniqueFamilies": 568,
+    "uniqueOrders": 162,
     "uniqueClasses": 36,
     "uniquePhyla": 12,
     "uniqueKingdoms": 6

@@ -1,42 +1,42 @@
 {
   "countryCode": "MV",
   "countryName": "Maldives",
-  "totalSpecies": 5497,
+  "totalSpecies": 5519,
   "groups": [
     {
       "name": "Other",
-      "species": 2772,
-      "percentage": 50.4,
+      "species": 2776,
+      "percentage": 50.3,
       "kingdom": "Animalia"
     },
     {
       "name": "Molluscs",
-      "species": 896,
-      "percentage": 16.3,
+      "species": 908,
+      "percentage": 16.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 528,
-      "percentage": 9.6,
+      "species": 533,
+      "percentage": 9.7,
       "kingdom": "Plantae"
     },
     {
       "name": "Other",
-      "species": 507,
+      "species": 505,
       "percentage": 9.2,
       "kingdom": "Chromista"
     },
     {
       "name": "Insects",
-      "species": 200,
+      "species": 201,
       "percentage": 3.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 180,
-      "percentage": 3.3,
+      "species": 185,
+      "percentage": 3.4,
       "kingdom": "Animalia"
     },
     {
@@ -47,15 +47,9 @@
     },
     {
       "name": "Other",
-      "species": 111,
+      "species": 110,
       "percentage": 2,
       "kingdom": "Bacteria"
-    },
-    {
-      "name": "Other",
-      "species": 27,
-      "percentage": 0.5,
-      "kingdom": "Protozoa"
     },
     {
       "name": "Arachnids",
@@ -70,16 +64,22 @@
       "kingdom": "Fungi"
     },
     {
+      "name": "Other",
+      "species": 22,
+      "percentage": 0.4,
+      "kingdom": "Protozoa"
+    },
+    {
+      "name": "Basidiomycota",
+      "species": 21,
+      "percentage": 0.4,
+      "kingdom": "Fungi"
+    },
+    {
       "name": "Mammals",
       "species": 21,
       "percentage": 0.4,
       "kingdom": "Animalia"
-    },
-    {
-      "name": "Basidiomycota",
-      "species": 18,
-      "percentage": 0.3,
-      "kingdom": "Fungi"
     },
     {
       "name": "Reptiles",
@@ -127,33 +127,33 @@
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 4114,
-      "percentage": 74.8
+      "species": 4136,
+      "percentage": 74.9
     },
     {
       "kingdom": "Plantae",
-      "species": 689,
-      "percentage": 12.5
+      "species": 694,
+      "percentage": 12.6
     },
     {
       "kingdom": "Chromista",
-      "species": 507,
+      "species": 505,
       "percentage": 9.2
     },
     {
       "kingdom": "Bacteria",
-      "species": 111,
+      "species": 110,
       "percentage": 2
     },
     {
       "kingdom": "Fungi",
-      "species": 48,
+      "species": 51,
       "percentage": 0.9
     },
     {
       "kingdom": "Protozoa",
-      "species": 27,
-      "percentage": 0.5
+      "species": 22,
+      "percentage": 0.4
     },
     {
       "kingdom": "Archaea",
@@ -162,7 +162,7 @@
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 2176,
+    "uniqueGenera": 2185,
     "uniqueFamilies": 923,
     "uniqueOrders": 234,
     "uniqueClasses": 54,

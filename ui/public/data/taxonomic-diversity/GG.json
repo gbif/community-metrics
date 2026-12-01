@@ -5,25 +5,25 @@
   "groups": [
     {
       "name": "Insects",
-      "species": 1362,
-      "percentage": 28.2,
-      "kingdom": "Animalia"
-    },
-    {
-      "name": "Other",
-      "species": 845,
-      "percentage": 17.5,
+      "species": 1376,
+      "percentage": 28.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 841,
-      "percentage": 17.4,
+      "species": 846,
+      "percentage": 17.5,
       "kingdom": "Plantae"
     },
     {
+      "name": "Other",
+      "species": 828,
+      "percentage": 17.1,
+      "kingdom": "Animalia"
+    },
+    {
       "name": "Birds",
-      "species": 558,
+      "species": 554,
       "percentage": 11.5,
       "kingdom": "Animalia"
     },
@@ -35,8 +35,8 @@
     },
     {
       "name": "Sac Fungi",
-      "species": 213,
-      "percentage": 4.4,
+      "species": 216,
+      "percentage": 4.5,
       "kingdom": "Fungi"
     },
     {
@@ -47,8 +47,8 @@
     },
     {
       "name": "Other",
-      "species": 131,
-      "percentage": 2.7,
+      "species": 126,
+      "percentage": 2.6,
       "kingdom": "Chromista"
     },
     {
@@ -59,25 +59,25 @@
     },
     {
       "name": "Basidiomycota",
-      "species": 58,
-      "percentage": 1.2,
+      "species": 64,
+      "percentage": 1.3,
       "kingdom": "Fungi"
     },
     {
       "name": "Mammals",
-      "species": 41,
+      "species": 40,
       "percentage": 0.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Ferns",
-      "species": 19,
+      "species": 18,
       "percentage": 0.4,
       "kingdom": "Plantae"
     },
     {
       "name": "Mosses",
-      "species": 13,
+      "species": 14,
       "percentage": 0.3,
       "kingdom": "Plantae"
     },
@@ -95,14 +95,14 @@
     },
     {
       "name": "Amphibians",
-      "species": 4,
+      "species": 3,
       "percentage": 0.1,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 2,
-      "percentage": 0,
+      "species": 3,
+      "percentage": 0.1,
       "kingdom": "Bacteria"
     },
     {
@@ -110,52 +110,41 @@
       "species": 1,
       "percentage": 0,
       "kingdom": "Fungi"
-    },
-    {
-      "name": "Other",
-      "species": 1,
-      "percentage": 0,
-      "kingdom": "Protozoa"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 3392,
-      "percentage": 70.1
+      "species": 3383,
+      "percentage": 70
     },
     {
       "kingdom": "Plantae",
-      "species": 1038,
-      "percentage": 21.5
+      "species": 1043,
+      "percentage": 21.6
     },
     {
       "kingdom": "Fungi",
-      "species": 272,
-      "percentage": 5.6
+      "species": 281,
+      "percentage": 5.8
     },
     {
       "kingdom": "Chromista",
-      "species": 131,
-      "percentage": 2.7
+      "species": 126,
+      "percentage": 2.6
     },
     {
       "kingdom": "Bacteria",
-      "species": 2,
-      "percentage": 0
-    },
-    {
-      "kingdom": "Protozoa",
-      "species": 1,
-      "percentage": 0
+      "species": 3,
+      "percentage": 0.1
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 2058,
-    "uniqueFamilies": 806,
-    "uniqueOrders": 206,
+    "uniqueGenera": 2054,
+    "uniqueFamilies": 796,
+    "uniqueOrders": 205,
     "uniqueClasses": 49,
     "uniquePhyla": 17,
-    "uniqueKingdoms": 6
+    "uniqueKingdoms": 5
   }
 }

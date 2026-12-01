@@ -1,95 +1,95 @@
 {
   "countryCode": "CR",
   "countryName": "Costa Rica",
-  "totalSpecies": 52175,
+  "totalSpecies": 52313,
   "groups": [
     {
       "name": "Insects",
-      "species": 21337,
-      "percentage": 40.9,
+      "species": 21313,
+      "percentage": 40.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Flowering Plants",
-      "species": 12039,
+      "species": 12108,
       "percentage": 23.1,
       "kingdom": "Plantae"
     },
     {
       "name": "Other",
-      "species": 4264,
+      "species": 4270,
       "percentage": 8.2,
       "kingdom": "Animalia"
     },
     {
       "name": "Sac Fungi",
-      "species": 3281,
+      "species": 3316,
       "percentage": 6.3,
       "kingdom": "Fungi"
     },
     {
       "name": "Molluscs",
-      "species": 2791,
-      "percentage": 5.3,
+      "species": 2802,
+      "percentage": 5.4,
       "kingdom": "Animalia"
     },
     {
       "name": "Basidiomycota",
-      "species": 1875,
+      "species": 1899,
       "percentage": 3.6,
       "kingdom": "Fungi"
     },
     {
-      "name": "Ferns",
-      "species": 1144,
-      "percentage": 2.2,
-      "kingdom": "Plantae"
-    },
-    {
       "name": "Birds",
-      "species": 1127,
+      "species": 1140,
       "percentage": 2.2,
       "kingdom": "Animalia"
     },
     {
+      "name": "Ferns",
+      "species": 1137,
+      "percentage": 2.2,
+      "kingdom": "Plantae"
+    },
+    {
       "name": "Other",
-      "species": 1079,
+      "species": 1077,
       "percentage": 2.1,
       "kingdom": "Plantae"
     },
     {
       "name": "Arachnids",
-      "species": 780,
+      "species": 782,
       "percentage": 1.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Mosses",
-      "species": 761,
+      "species": 769,
       "percentage": 1.5,
       "kingdom": "Plantae"
     },
     {
       "name": "Other",
-      "species": 473,
+      "species": 474,
       "percentage": 0.9,
       "kingdom": "Chromista"
     },
     {
-      "name": "Reptiles",
-      "species": 320,
+      "name": "Mammals",
+      "species": 322,
       "percentage": 0.6,
       "kingdom": "Animalia"
     },
     {
-      "name": "Mammals",
-      "species": 319,
+      "name": "Reptiles",
+      "species": 318,
       "percentage": 0.6,
       "kingdom": "Animalia"
     },
     {
       "name": "Amphibians",
-      "species": 244,
+      "species": 245,
       "percentage": 0.5,
       "kingdom": "Animalia"
     },
@@ -101,13 +101,13 @@
     },
     {
       "name": "Other",
-      "species": 78,
+      "species": 76,
       "percentage": 0.1,
       "kingdom": "Bacteria"
     },
     {
       "name": "Gymnosperms",
-      "species": 37,
+      "species": 38,
       "percentage": 0.1,
       "kingdom": "Plantae"
     },
@@ -128,27 +128,33 @@
       "species": 1,
       "percentage": 0,
       "kingdom": "Archaea"
+    },
+    {
+      "name": "Other",
+      "species": 1,
+      "percentage": 0,
+      "kingdom": "Viruses"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Animalia",
-      "species": 31182,
-      "percentage": 59.8
+      "species": 31192,
+      "percentage": 59.6
     },
     {
       "kingdom": "Plantae",
-      "species": 15060,
+      "species": 15129,
       "percentage": 28.9
     },
     {
       "kingdom": "Fungi",
-      "species": 5174,
-      "percentage": 9.9
+      "species": 5233,
+      "percentage": 10
     },
     {
       "kingdom": "Chromista",
-      "species": 473,
+      "species": 474,
       "percentage": 0.9
     },
     {
@@ -158,7 +164,7 @@
     },
     {
       "kingdom": "Bacteria",
-      "species": 78,
+      "species": 76,
       "percentage": 0.1
     },
     {
@@ -170,14 +176,19 @@
       "kingdom": "Archaea",
       "species": 1,
       "percentage": 0
+    },
+    {
+      "kingdom": "Viruses",
+      "species": 1,
+      "percentage": 0
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 10924,
+    "uniqueGenera": 10918,
     "uniqueFamilies": 1959,
     "uniqueOrders": 318,
     "uniqueClasses": 61,
     "uniquePhyla": 20,
-    "uniqueKingdoms": 8
+    "uniqueKingdoms": 9
   }
 }

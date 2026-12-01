@@ -1,36 +1,36 @@
 {
   "countryCode": "BF",
   "countryName": "Burkina Faso",
-  "totalSpecies": 3563,
+  "totalSpecies": 3614,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 2154,
-      "percentage": 60.5,
+      "species": 2183,
+      "percentage": 60.4,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
-      "species": 453,
-      "percentage": 12.7,
+      "species": 463,
+      "percentage": 12.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 421,
-      "percentage": 11.8,
+      "species": 409,
+      "percentage": 11.3,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
-      "species": 174,
-      "percentage": 4.9,
+      "species": 175,
+      "percentage": 4.8,
       "kingdom": "Animalia"
     },
     {
       "name": "Mammals",
-      "species": 105,
-      "percentage": 2.9,
+      "species": 108,
+      "percentage": 3,
       "kingdom": "Animalia"
     },
     {
@@ -41,13 +41,13 @@
     },
     {
       "name": "Sac Fungi",
-      "species": 46,
-      "percentage": 1.3,
+      "species": 45,
+      "percentage": 1.2,
       "kingdom": "Fungi"
     },
     {
       "name": "Reptiles",
-      "species": 43,
+      "species": 44,
       "percentage": 1.2,
       "kingdom": "Animalia"
     },
@@ -56,6 +56,12 @@
       "species": 31,
       "percentage": 0.9,
       "kingdom": "Fungi"
+    },
+    {
+      "name": "Other",
+      "species": 17,
+      "percentage": 0.5,
+      "kingdom": "Viruses"
     },
     {
       "name": "Molluscs",
@@ -76,73 +82,67 @@
       "kingdom": "Plantae"
     },
     {
-      "name": "Other",
-      "species": 8,
-      "percentage": 0.2,
-      "kingdom": "Bacteria"
-    },
-    {
       "name": "Amphibians",
       "species": 7,
       "percentage": 0.2,
       "kingdom": "Animalia"
     },
     {
+      "name": "Mosses",
+      "species": 7,
+      "percentage": 0.2,
+      "kingdom": "Plantae"
+    },
+    {
       "name": "Other",
-      "species": 3,
+      "species": 7,
+      "percentage": 0.2,
+      "kingdom": "Bacteria"
+    },
+    {
+      "name": "Gymnosperms",
+      "species": 2,
       "percentage": 0.1,
-      "kingdom": "Viruses"
+      "kingdom": "Plantae"
     },
     {
       "name": "Other",
       "species": 2,
       "percentage": 0.1,
       "kingdom": "Fungi"
-    },
-    {
-      "name": "Gymnosperms",
-      "species": 1,
-      "percentage": 0,
-      "kingdom": "Plantae"
-    },
-    {
-      "name": "Mosses",
-      "species": 1,
-      "percentage": 0,
-      "kingdom": "Plantae"
     }
   ],
   "kingdomSummaries": [
     {
       "kingdom": "Plantae",
-      "species": 2185,
-      "percentage": 61.3
+      "species": 2221,
+      "percentage": 61.5
     },
     {
       "kingdom": "Animalia",
-      "species": 1288,
-      "percentage": 36.1
+      "species": 1291,
+      "percentage": 35.7
     },
     {
       "kingdom": "Fungi",
-      "species": 79,
+      "species": 78,
       "percentage": 2.2
     },
     {
-      "kingdom": "Bacteria",
-      "species": 8,
-      "percentage": 0.2
+      "kingdom": "Viruses",
+      "species": 17,
+      "percentage": 0.5
     },
     {
-      "kingdom": "Viruses",
-      "species": 3,
-      "percentage": 0.1
+      "kingdom": "Bacteria",
+      "species": 7,
+      "percentage": 0.2
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 792,
-    "uniqueFamilies": 302,
-    "uniqueOrders": 82,
+    "uniqueGenera": 830,
+    "uniqueFamilies": 304,
+    "uniqueOrders": 81,
     "uniqueClasses": 17,
     "uniquePhyla": 6,
     "uniqueKingdoms": 5

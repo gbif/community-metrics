@@ -1,35 +1,35 @@
 {
   "countryCode": "TJ",
   "countryName": "Tajikistan",
-  "totalSpecies": 5748,
+  "totalSpecies": 5771,
   "groups": [
     {
       "name": "Flowering Plants",
-      "species": 2984,
-      "percentage": 51.9,
+      "species": 2968,
+      "percentage": 51.4,
       "kingdom": "Plantae"
     },
     {
       "name": "Insects",
-      "species": 1323,
-      "percentage": 23,
+      "species": 1358,
+      "percentage": 23.5,
       "kingdom": "Animalia"
     },
     {
       "name": "Birds",
-      "species": 344,
+      "species": 345,
       "percentage": 6,
       "kingdom": "Animalia"
     },
     {
       "name": "Other",
       "species": 256,
-      "percentage": 4.5,
+      "percentage": 4.4,
       "kingdom": "Chromista"
     },
     {
       "name": "Other",
-      "species": 212,
+      "species": 214,
       "percentage": 3.7,
       "kingdom": "Animalia"
     },
@@ -41,13 +41,13 @@
     },
     {
       "name": "Sac Fungi",
-      "species": 145,
+      "species": 146,
       "percentage": 2.5,
       "kingdom": "Fungi"
     },
     {
       "name": "Basidiomycota",
-      "species": 80,
+      "species": 81,
       "percentage": 1.4,
       "kingdom": "Fungi"
     },
@@ -59,20 +59,26 @@
     },
     {
       "name": "Mammals",
-      "species": 53,
+      "species": 54,
       "percentage": 0.9,
       "kingdom": "Animalia"
     },
     {
       "name": "Reptiles",
-      "species": 41,
+      "species": 40,
       "percentage": 0.7,
       "kingdom": "Animalia"
     },
     {
       "name": "Gymnosperms",
-      "species": 20,
+      "species": 17,
       "percentage": 0.3,
+      "kingdom": "Plantae"
+    },
+    {
+      "name": "Mosses",
+      "species": 14,
+      "percentage": 0.2,
       "kingdom": "Plantae"
     },
     {
@@ -80,12 +86,6 @@
       "species": 14,
       "percentage": 0.2,
       "kingdom": "Bacteria"
-    },
-    {
-      "name": "Mosses",
-      "species": 12,
-      "percentage": 0.2,
-      "kingdom": "Plantae"
     },
     {
       "name": "Other",
@@ -121,23 +121,23 @@
   "kingdomSummaries": [
     {
       "kingdom": "Plantae",
-      "species": 3032,
-      "percentage": 52.7
+      "species": 3015,
+      "percentage": 52.2
     },
     {
       "kingdom": "Animalia",
-      "species": 2216,
-      "percentage": 38.6
+      "species": 2254,
+      "percentage": 39.1
     },
     {
       "kingdom": "Chromista",
       "species": 256,
-      "percentage": 4.5
+      "percentage": 4.4
     },
     {
       "kingdom": "Fungi",
-      "species": 226,
-      "percentage": 3.9
+      "species": 228,
+      "percentage": 4
     },
     {
       "kingdom": "Bacteria",
@@ -151,9 +151,9 @@
     }
   ],
   "taxonomicRanks": {
-    "uniqueGenera": 1186,
-    "uniqueFamilies": 386,
-    "uniqueOrders": 95,
+    "uniqueGenera": 1204,
+    "uniqueFamilies": 393,
+    "uniqueOrders": 97,
     "uniqueClasses": 22,
     "uniquePhyla": 10,
     "uniqueKingdoms": 6
